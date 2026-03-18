@@ -1,0 +1,183 @@
+<!-- ===================== index.html ===================== -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IYUPP Cake Shop</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <span class="logo-icon">🎂</span>
+    <span class="logo-text">IYUPP</span>
+  </div>
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#menu">Menu</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<!-- ===================== BERANDA ===================== -->
+<section id="beranda" class="hero">
+  <div class="hero-text">
+    <h2>Sweet Rainbow Happiness 🌈</h2>
+    <p class="hero-desc">
+      Selamat datang di <b>IYUPP Cake Shop</b> 🎂, tempat terbaik untuk menikmati kue cantik dan lezat.
+    </p>
+    <p class="hero-desc">
+      Kami menyediakan berbagai pilihan kue premium yang cocok untuk ulang tahun, acara spesial, atau sekadar menikmati waktu santai 💖
+    </p>
+
+    <div class="hero-buttons">
+      <button onclick="scrollToMenu()">Lihat Menu</button>
+      <button class="btn-secondary" onclick="scrollToContact()">Pesan Sekarang</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MENU ===================== -->
+<section id="menu" class="menu">
+  <h2>Menu Spesial Kami 🍰</h2>
+  <p class="section-desc">Pilihan kue terbaik dengan tampilan menarik dan rasa premium</p>
+
+  <div class="menu-grid">
+
+    <div class="menu-item">
+      <img src="rainbowcake.jpg">
+      <div class="menu-info">
+        <h3>Rainbow Cake</h3>
+        <p>Rp 50.000</p>
+        <button onclick="orderWA('Rainbow Cake','50000')">Pesan</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="RainbowCupcakes.jpg">
+      <div class="menu-info">
+        <h3>Rainbow Cupcake</h3>
+        <p>Rp 10.000</p>
+        <button onclick="orderWA('Rainbow Cupcake','10000')">Pesan</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="rainbowdonut.jpg">
+      <div class="menu-info">
+        <h3>Rainbow Donut</h3>
+        <p>Rp 12.000</p>
+        <button onclick="orderWA('Rainbow Donut','12000')">Pesan</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="birthdaycake.jpg">
+      <div class="menu-info">
+        <h3>Birthday Cake</h3>
+        <p>Rp 80.000</p>
+        <button onclick="orderWA('Birthday Cake','80000')">Pesan</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="cakedessert.jpg">
+      <div class="menu-info">
+        <h3>Dessert Cake</h3>
+        <p>Rp 45.000</p>
+        <button onclick="orderWA('Dessert Cake','45000')">Pesan</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="CheeseCake.jpg">
+      <div class="menu-info">
+        <h3>Cheese Cake</h3>
+        <p>Rp 65.000</p>
+        <button onclick="orderWA('Cheese Cake','65000')">Pesan</button>
+      </div>
+    </div>
+
+     <div class="menu-item">
+      <img src="creamcheesepoundcake.jpg">
+      <div class="menu-info">
+        <h3>Cream Cheese Pound Cake</h3>
+        <p>Rp 70.000</p>
+        <button onclick="orderWA('Cream Cheese Pound Cake','70000')">Pesan</button>
+      </div>
+    </div>
+
+     <div class="menu-item">
+      <img src="chocolatebiscuitcake3.JPG">
+      <div class="menu-info">
+        <h3>Chocolate Biscuit Cake</h3>
+        <p>Rp 40.000</p>
+        <button onclick="orderWA('Chocolate Biscuit Cake','40000')">Pesan</button>
+      </div>
+    </div>
+
+      <div class="menu-item">
+      <img src="redvelvetacake.jpg">
+      <div class="menu-info">
+        <h3>Redvelvet Cake</h3>
+        <p>Rp 20.000</p>
+        <button onclick="orderWA('CRedvelvet Cake','20000')">Pesan</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== TENTANG ===================== -->
+<section id="tentang" class="about">
+  <h2>Tentang IYUPP 💖</h2>
+  <p>
+    IYUPP Cake Shop adalah toko kue modern dengan konsep colorful 🌈 yang menghadirkan produk berkualitas tinggi.
+  </p>
+
+  <div class="about-grid">
+    <div class="about-box">
+      <h3>🎯 Visi</h3>
+      <p>Menjadi toko kue favorit dengan kualitas terbaik dan pelayanan ramah.</p>
+    </div>
+
+    <div class="about-box">
+      <h3>🍰 Misi</h3>
+      <p>Menyediakan kue lezat, fresh, dan tampil menarik untuk semua pelanggan.</p>
+    </div>
+  </div>
+
+  <div class="payment-box">
+    <h3>Pembayaran</h3>
+    <ul>
+      <li>💳 Transfer Bank</li>
+      <li>📱 E-Wallet (OVO, DANA, GoPay)</li>
+      <li>🚚 COD</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== KONTAK ===================== -->
+<section id="kontak" class="contact">
+  <h2>Kontak Kami 📞</h2>
+  <p>Hubungi kami untuk pemesanan atau informasi lebih lanjut</p>
+
+  <div class="contact-box">
+    <p>📱 WhatsApp: 0838-7804-8539</p>
+    <p>📷 Instagram: @iyupp_cake</p>
+    <p>📍 Lokasi: Medan</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 IYUPP Cake Shop</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
